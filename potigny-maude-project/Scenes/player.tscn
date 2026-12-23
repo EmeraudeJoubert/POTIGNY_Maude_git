@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://16sq5sitrki1"]
+
+[ext_resource type="Texture2D" uid="uid://b0i0drp3egs4x" path="res://Assets/chat-emote.png" id="1_v0iea"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=1428258084]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_v0iea")
