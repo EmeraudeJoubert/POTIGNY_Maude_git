@@ -2,7 +2,28 @@
 
 [ext_resource type="PackedScene" uid="uid://16sq5sitrki1" path="res://Scenes/player.tscn" id="1_i04dx"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
+size = Vector2(1401, 65.99994)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wgg1p"]
+size = Vector2(1217.5, 46.999977)
+
 [node name="Root" type="Node2D" unique_id=119822348]
 
-[node name="Player" parent="." unique_id=1428258084 instance=ExtResource("1_i04dx")]
-position = Vector2(564, 422)
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1536240040]
+position = Vector2(572, 666)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=952710518]
+shape = SubResource("RectangleShape2D_1mw37")
+debug_color = Color(0.93007904, 2.8493405e-05, 0.660198, 0.41960785)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=206868929]
+position = Vector2(2.25, -675)
+scale = Vector2(0.9999998, 0.9999998)
+shape = SubResource("RectangleShape2D_wgg1p")
+debug_color = Color(0.93007904, 2.8493405e-05, 0.660198, 0.41960785)
+
+[node name="Player" parent="." unique_id=946320543 node_paths=PackedStringArray("player") instance=ExtResource("1_i04dx")]
+position = Vector2(920, 293)
+speed = 10.0
+player = NodePath(".")

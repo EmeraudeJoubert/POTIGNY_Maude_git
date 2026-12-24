@@ -3,7 +3,17 @@
 [ext_resource type="Texture2D" uid="uid://b0i0drp3egs4x" path="res://Assets/chat-emote.png" id="1_v0iea"]
 [ext_resource type="Script" uid="uid://dubdqepbeejbo" path="res://Scripts/player.gd" id="2_cvnsp"]
 
-[node name="Player" type="Sprite2D" unique_id=1428258084]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
+size = Vector2(460.0001, 430.00012)
+
+[node name="Player" type="Area2D" unique_id=946320543]
 scale = Vector2(0.2, 0.2)
-texture = ExtResource("1_v0iea")
 script = ExtResource("2_cvnsp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=887869237]
+texture = ExtResource("1_v0iea")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=904694024]
+position = Vector2(-3.7252896e-06, 8.940695e-07)
+scale = Vector2(0.9999997, 0.9999997)
+shape = SubResource("RectangleShape2D_1mw37")

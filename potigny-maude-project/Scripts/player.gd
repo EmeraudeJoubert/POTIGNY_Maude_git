@@ -1,14 +1,30 @@
-extends Sprite2D
+extends Area2D
 
 #la vitesse paraît très basse en code et très rapide en jeu ?
 @export var speed: float = 3
+@export var player: Area2D 
+
+
+var screen_size: Vector2
+	#test raté
+	#set(size):
+		#screen_size = get_viewport().get_visible_rect().size
+
+var player_position: Vector2
+	#set(value):
+		#player_position = player_position.clamp(Vector2.ZERO, screen_size)
 
 
 func _ready() -> void:
-	pass
+	screen_size = get_viewport().get_visible_rect().size
+	print(screen_size)
+	#pass
+	
 
 
-func _process(_delta: float) -> void:
+
+func _physics_process(_delta: float) -> void:
+	
 	#bouger dans la bonne direction
 	var velocity = Vector2.ZERO
 	if Input.is_action_pressed("move_right"):
@@ -23,4 +39,23 @@ func _process(_delta: float) -> void:
 	#faire bouger le sprite
 	if velocity.length() > 0:
 		velocity = velocity.normalized() * speed
-		$".".global_position += velocity
+		player.global_position += velocity
+		
+	
+	
+	##clamp de la position du personnage (essai)
+	#if (global_position.x < 0) or (global_position.x > 1152):
+		#speed = 0
+	#player.get_global_position
+	#position = position.clamp(Vector2.ZERO, screen_size)
+	
+	position += velocity * _delta
+	position = position.clamp(Vector2.ZERO, screen_size)
+
+	#player_position = player.global_position
+	#player_position += velocity * _delta
+	#player_position.clamp(Vector2.ZERO, screen_size)
+	#player_position = player.global_position
+	
+	
+	#player.global_position.clampf(screen)
