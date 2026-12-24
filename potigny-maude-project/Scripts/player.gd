@@ -1,4 +1,5 @@
 extends Area2D
+class_name Player
 
 #la vitesse paraît très basse en code et très rapide en jeu ?
 @export var speed: float = 3
@@ -10,6 +11,8 @@ var screen_size: Vector2
 	#set(size):
 		#screen_size = get_viewport().get_visible_rect().size
 
+var screen_left: Vector2 = Vector2.ZERO
+
 var player_position: Vector2
 	#set(value):
 		#player_position = player_position.clamp(Vector2.ZERO, screen_size)
@@ -17,6 +20,8 @@ var player_position: Vector2
 
 func _ready() -> void:
 	screen_size = get_viewport().get_visible_rect().size
+	screen_size -= Vector2(45, 40)
+	screen_left += Vector2(45, 45)
 	print(screen_size)
 	#pass
 	
@@ -50,7 +55,7 @@ func _physics_process(_delta: float) -> void:
 	#position = position.clamp(Vector2.ZERO, screen_size)
 	
 	position += velocity * _delta
-	position = position.clamp(Vector2.ZERO, screen_size)
+	position = position.clamp(screen_left, screen_size)
 
 	#player_position = player.global_position
 	#player_position += velocity * _delta
