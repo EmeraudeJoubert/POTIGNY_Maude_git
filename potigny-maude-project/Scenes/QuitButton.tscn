@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bn80xjhtlpra4"]
+
+[ext_resource type="Script" uid="uid://rwl2wdnjhua7" path="res://Scripts/quit_button.gd" id="1_1cmwl"]
+[ext_resource type="Texture2D" uid="uid://6vgcebvyg0qj" path="res://Assets/BOUTON3.png" id="1_s16ec"]
+
+[node name="Control" type="Button" unique_id=2061161104]
+custom_minimum_size = Vector2(200, 50)
+offset_right = 200.0
+offset_bottom = 50.0
+text = "Quit"
+flat = true
+icon_alignment = 1
+expand_icon = true
+script = ExtResource("1_1cmwl")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=36497773]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_s16ec")
+region_rect = Rect2(2.2314186, 3.5553188, 161.76859, 104.233765)
+patch_margin_left = 34
+patch_margin_top = 29
+patch_margin_right = 47
+patch_margin_bottom = 32
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="Label" type="Label" parent="." unique_id=2058908004]
+modulate = Color(0.9867025, 0.44579577, 0.31234393, 1)
+custom_minimum_size = Vector2(180, 40)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Quit"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
+[connection signal="pressed" from="." to="." method="_on_pressed"]
+[connection signal="mouse_entered" from="NinePatchRect" to="." method="_on_nine_patch_rect_mouse_entered"]

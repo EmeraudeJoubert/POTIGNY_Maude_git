@@ -6,14 +6,15 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
 size = Vector2(460.0001, 430.00012)
 
-[node name="Player" type="Area2D" unique_id=946320543]
+[node name="Player" type="Area2D" unique_id=946320543 node_paths=PackedStringArray("player")]
 scale = Vector2(0.2, 0.2)
 script = ExtResource("2_cvnsp")
+player = NodePath(".")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=887869237]
 texture = ExtResource("1_v0iea")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=904694024]
-position = Vector2(-3.7252896e-06, 8.940695e-07)
-scale = Vector2(0.9999997, 0.9999997)
+position = Vector2(-3.7252892e-06, 8.940694e-07)
+scale = Vector2(0.9999995, 0.9999995)
 shape = SubResource("RectangleShape2D_1mw37")

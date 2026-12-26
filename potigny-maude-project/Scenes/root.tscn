@@ -14,6 +14,7 @@ size = Vector2(1217.5, 46.999977)
 position = Vector2(572, 666)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=952710518]
+position = Vector2(62, 10)
 shape = SubResource("RectangleShape2D_1mw37")
 debug_color = Color(0.93007904, 2.8493405e-05, 0.660198, 0.41960785)
 

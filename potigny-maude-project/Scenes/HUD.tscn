@@ -1,9 +1,36 @@
 [gd_scene format=3 uid="uid://bm1ep5u0c2ito"]
 
-[node name="Control" type="Control" unique_id=75860922]
+[ext_resource type="PackedScene" uid="uid://bn80xjhtlpra4" path="res://Scenes/QuitButton.tscn" id="1_sd512"]
+[ext_resource type="PackedScene" uid="uid://bugswrkn3j0es" path="res://Scenes/StartButton.tscn" id="2_s3jbq"]
+[ext_resource type="PackedScene" uid="uid://dcdu2wvkqp7cw" path="res://Scenes/root.tscn" id="3_s3jbq"]
+
+[node name="Menu" type="Control" unique_id=75860922]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2049922908]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=2000042690]
+layout_mode = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Button" parent="CenterContainer/VBoxContainer" unique_id=1399962663 instance=ExtResource("2_s3jbq")]
+layout_mode = 2
+text = "Start"
+target_scene = ExtResource("3_s3jbq")
+
+[node name="QuitButton" parent="CenterContainer/VBoxContainer" unique_id=1594363911 instance=ExtResource("1_sd512")]
+layout_mode = 2
+text = "Quit"

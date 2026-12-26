@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bugswrkn3j0es"]
+
+[ext_resource type="Script" uid="uid://cn45muw8ninya" path="res://Scripts/start_button.gd" id="1_x7vq8"]
+[ext_resource type="Texture2D" uid="uid://bpp4sh5a8bejr" path="res://Assets/BOUTON4.png" id="2_0h8dm"]
+
+[node name="Button" type="Button" unique_id=1399962663]
+custom_minimum_size = Vector2(200, 50)
+offset_right = 8.0
+offset_bottom = 8.0
+flat = true
+script = ExtResource("1_x7vq8")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1377105946]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_0h8dm")
+region_rect = Rect2(2.2314186, 3.5553188, 161.76859, 104.233765)
+patch_margin_left = 34
+patch_margin_top = 29
+patch_margin_right = 47
+patch_margin_bottom = 32
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+
+[node name="Label" type="Label" parent="." unique_id=357480281]
+modulate = Color(0.9882353, 0.44705883, 0.3137255, 1)
+custom_minimum_size = Vector2(180, 40)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Start"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
