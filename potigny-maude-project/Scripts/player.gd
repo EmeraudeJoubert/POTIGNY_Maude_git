@@ -2,7 +2,8 @@ extends Area2D
 class_name Player
 
 #la vitesse paraît très basse en code et très rapide en jeu ?
-@export var speed: float = 3
+#possiblement lié à la différence entre _physics_process et _process
+@export var player_speed: float = 3
 @export var player: Area2D 
 
 
@@ -43,7 +44,7 @@ func _physics_process(_delta: float) -> void:
 	
 	#faire bouger le sprite
 	if velocity.length() > 0:
-		velocity = velocity.normalized() * speed
+		velocity = velocity.normalized() * player_speed
 		player.global_position += velocity
 		
 	

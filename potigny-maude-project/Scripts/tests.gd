@@ -1,8 +1,10 @@
 extends Node
 
-#feuille de test pour farfouiller du code si besoin
+#feuille de test pour farfouiller du code si besoin (+ commentaires)
 
 #sans characterbody les collisions ne fonctionnent pas !
+
+
 const SPEED = 10
 
 
