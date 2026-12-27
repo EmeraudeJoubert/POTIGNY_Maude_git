@@ -1,7 +1,7 @@
 extends Area2D
-class_name Pickup
+class_name PickupCoin
 
-@export var base_value: int
+@export var base_value: int = 1
 @export var speed: float = 100
 @export var moving_on_x: bool = true
 
@@ -12,7 +12,7 @@ var current_position: float = position.x
 	#get:
 		#return local_position
 
-signal collected(base_value)
+signal collected(base_value: int)
 
 func _ready() -> void:
 	#position.x += 100
@@ -27,7 +27,9 @@ func _physics_process(delta: float) -> void:
 
 func _on_area_entered(area: Area2D) -> void:
 	print("area entered")
+	
 	collected.emit(base_value)
+	
 	#faire disparaître le pickup
 	queue_free()
 

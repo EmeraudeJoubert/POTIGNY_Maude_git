@@ -1,5 +1,0 @@
-[gd_scene format=3 uid="uid://dnxq1ps7pugsg"]
-
-[ext_resource type="PackedScene" uid="uid://b5o423fa52gmk" path="res://Scenes/pickup.tscn" id="1_2qo34"]
-
-[node name="Pickup" unique_id=480741249 instance=ExtResource("1_2qo34")]

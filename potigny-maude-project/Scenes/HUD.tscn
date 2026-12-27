@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bm1ep5u0c2ito"]
+
+[ext_resource type="Script" uid="uid://cvdmvtw0m4l22" path="res://Scripts/hud.gd" id="1_c3eba"]
+[ext_resource type="PackedScene" uid="uid://bn80xjhtlpra4" path="res://Scenes/QuitButton.tscn" id="1_sd512"]
+[ext_resource type="FontFile" uid="uid://c2qmbi40ya6ij" path="res://Assets/Melons.otf" id="5_g8s2e"]
+
+[node name="Menu" type="CanvasLayer" unique_id=2036733030]
+script = ExtResource("1_c3eba")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2049922908]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CoinLabel" type="Label" parent="." unique_id=486723441]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 100)
+offset_right = 173.0
+offset_bottom = 97.0
+theme_override_fonts/font = ExtResource("5_g8s2e")
+theme_override_font_sizes/font_size = 32
+text = "Coins : 12"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control" parent="." unique_id=2061161104 instance=ExtResource("1_sd512")]
+custom_minimum_size = Vector2(100, 50)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -112.0
+offset_top = 20.0
+offset_right = -12.0
+offset_bottom = 70.0
+grow_horizontal = 0

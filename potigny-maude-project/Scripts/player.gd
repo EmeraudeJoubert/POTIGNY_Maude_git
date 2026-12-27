@@ -3,7 +3,7 @@ class_name Player
 
 #la vitesse paraît très basse en code et très rapide en jeu ?
 #possiblement lié à la différence entre _physics_process et _process
-@export var player_speed: float = 3
+@export var player_speed: float = 6
 @export var player: Area2D 
 
 

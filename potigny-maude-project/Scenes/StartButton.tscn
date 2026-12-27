@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cn45muw8ninya" path="res://Scripts/start_button.gd" id="1_x7vq8"]
 [ext_resource type="Texture2D" uid="uid://bpp4sh5a8bejr" path="res://Assets/BOUTON4.png" id="2_0h8dm"]
+[ext_resource type="FontFile" uid="uid://c2qmbi40ya6ij" path="res://Assets/Melons.otf" id="3_bvqgt"]
 
 [node name="Button" type="Button" unique_id=1399962663]
 custom_minimum_size = Vector2(200, 50)
@@ -41,6 +42,8 @@ offset_right = 20.0
 offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_bvqgt")
+theme_override_font_sizes/font_size = 30
 text = "Start"
 horizontal_alignment = 1
 vertical_alignment = 1

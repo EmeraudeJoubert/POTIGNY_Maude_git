@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://dcdu2wvkqp7cw"]
 
+[ext_resource type="Script" uid="uid://vs4lddgf41ku" path="res://Scripts/root.gd" id="1_c3mwy"]
 [ext_resource type="PackedScene" uid="uid://16sq5sitrki1" path="res://Scenes/player.tscn" id="1_i04dx"]
-[ext_resource type="PackedScene" uid="uid://b5o423fa52gmk" path="res://Scenes/pickup.tscn" id="2_8pvmw"]
+[ext_resource type="PackedScene" uid="uid://bm1ep5u0c2ito" path="res://Scenes/HUD.tscn" id="4_4g5cr"]
+[ext_resource type="PackedScene" uid="uid://b5o423fa52gmk" path="res://Scenes/PickupCoin.tscn" id="4_c3mwy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
 size = Vector2(1401, 65.99994)
@@ -10,6 +12,7 @@ size = Vector2(1401, 65.99994)
 size = Vector2(1217.5, 46.999977)
 
 [node name="Root" type="Node2D" unique_id=119822348]
+script = ExtResource("1_c3mwy")
 
 [node name="Player" parent="." unique_id=946320543 instance=ExtResource("1_i04dx")]
 position = Vector2(920, 293)
@@ -29,5 +32,22 @@ scale = Vector2(0.9999998, 0.9999998)
 shape = SubResource("RectangleShape2D_wgg1p")
 debug_color = Color(0.93007904, 2.8493405e-05, 0.660198, 0.41960785)
 
-[node name="Pickup2" parent="." unique_id=449925582 instance=ExtResource("2_8pvmw")]
-position = Vector2(596, 509)
+[node name="Menu" parent="." unique_id=2036733030 instance=ExtResource("4_4g5cr")]
+
+[node name="coins" type="Node2D" parent="." unique_id=620968257]
+
+[node name="Pickup" parent="coins" unique_id=480741249 instance=ExtResource("4_c3mwy")]
+position = Vector2(397, 153)
+
+[node name="Pickup2" parent="coins" unique_id=116658919 instance=ExtResource("4_c3mwy")]
+position = Vector2(118, 279)
+
+[node name="Pickup3" parent="coins" unique_id=1194930116 instance=ExtResource("4_c3mwy")]
+position = Vector2(312, 431)
+
+[connection signal="collected" from="coins/Pickup" to="." method="_on_pickupcoin_collected"]
+[connection signal="collected" from="coins/Pickup" to="." method="_on_pickup_collected"]
+[connection signal="collected" from="coins/Pickup2" to="." method="_on_pickupcoin_collected"]
+[connection signal="collected" from="coins/Pickup2" to="." method="_on_pickup_collected"]
+[connection signal="collected" from="coins/Pickup3" to="." method="_on_pickupcoin_collected"]
+[connection signal="collected" from="coins/Pickup3" to="." method="_on_pickup_collected"]

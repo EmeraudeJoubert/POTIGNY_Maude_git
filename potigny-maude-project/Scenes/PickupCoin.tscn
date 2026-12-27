@@ -1,17 +1,18 @@
 [gd_scene format=3 uid="uid://b5o423fa52gmk"]
 
-[ext_resource type="Script" uid="uid://ce13h0drk1psp" path="res://Scripts/pickup.gd" id="1_v7u4w"]
-[ext_resource type="Texture2D" uid="uid://c2ti8uguyrjh" path="res://Assets/selection-circle.png" id="2_cya6u"]
+[ext_resource type="Script" uid="uid://ce13h0drk1psp" path="res://Scripts/pickup_coin.gd" id="1_7w6g7"]
+[ext_resource type="Texture2D" uid="uid://c2ti8uguyrjh" path="res://Assets/selection-circle.png" id="2_e4qlo"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
 size = Vector2(53, 54)
 
 [node name="Pickup" type="Area2D" unique_id=480741249]
-script = ExtResource("1_v7u4w")
+script = ExtResource("1_7w6g7")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=818143444]
+modulate = Color(0.9529412, 0.85490197, 0.49803922, 1)
 scale = Vector2(0.03, 0.03)
-texture = ExtResource("2_cya6u")
+texture = ExtResource("2_e4qlo")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1628348953]
 scale = Vector2(0.99999994, 0.99999994)

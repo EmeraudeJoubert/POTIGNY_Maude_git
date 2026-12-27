@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://rwl2wdnjhua7" path="res://Scripts/quit_button.gd" id="1_1cmwl"]
 [ext_resource type="Texture2D" uid="uid://6vgcebvyg0qj" path="res://Assets/BOUTON3.png" id="1_s16ec"]
+[ext_resource type="FontFile" uid="uid://c2qmbi40ya6ij" path="res://Assets/Melons.otf" id="3_oi05t"]
 
 [node name="Control" type="Button" unique_id=2061161104]
 custom_minimum_size = Vector2(200, 50)
@@ -44,6 +45,8 @@ offset_right = 20.0
 offset_bottom = 11.5
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_oi05t")
+theme_override_font_sizes/font_size = 30
 text = "Quit"
 horizontal_alignment = 1
 vertical_alignment = 1

@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://dfa154ssqjnrl"]
+
+[ext_resource type="PackedScene" uid="uid://bugswrkn3j0es" path="res://Scenes/StartButton.tscn" id="1_1ehe0"]
+[ext_resource type="PackedScene" uid="uid://dcdu2wvkqp7cw" path="res://Scenes/root.tscn" id="2_ce3w2"]
+[ext_resource type="PackedScene" uid="uid://bn80xjhtlpra4" path="res://Scenes/QuitButton.tscn" id="3_n45e2"]
+
+[node name="MainMenu" type="Control" unique_id=473175620]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=372780084]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -60.0
+offset_right = 100.0
+offset_bottom = 60.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Button" parent="VBoxContainer" unique_id=1399962663 instance=ExtResource("1_1ehe0")]
+layout_mode = 2
+text = "Start"
+target_scene = ExtResource("2_ce3w2")
+
+[node name="QuitButton" parent="VBoxContainer" unique_id=2061161104 instance=ExtResource("3_n45e2")]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="." unique_id=2086554849]
+custom_minimum_size = Vector2(400, 100)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 50.0
+offset_top = -148.0
+offset_right = 650.0
+offset_bottom = -48.0
+grow_vertical = 0
+text = "Credits : 
+
+Font : Melons by Abo Daniel Studio -
+Self-made visuals - "
+vertical_alignment = 2
