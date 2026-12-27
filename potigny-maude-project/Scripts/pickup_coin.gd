@@ -34,7 +34,7 @@ func _on_area_entered(area: Area2D) -> void:
 	queue_free()
 
 
-#tentatives de movement de droite à gauche (à revoir si possible)
+##tentatives de movement de droite à gauche (à revoir si possible)
 func moving(delta: float):
 	
 	#for i in range(11):

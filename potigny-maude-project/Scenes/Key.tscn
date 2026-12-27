@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ba2j3vfygvnqc"]
+
+[ext_resource type="Script" uid="uid://bayarnlimb65d" path="res://Scripts/key.gd" id="1_og2wv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
+size = Vector2(250.00018, 550.00024)
+
+[node name="Area2D" type="Area2D" unique_id=343127220]
+script = ExtResource("1_og2wv")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1354419480]
+unique_name_in_owner = true
+scale = Vector2(0.1, 0.1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1250823596]
+position = Vector2(0.5000002, 2.499995)
+scale = Vector2(0.09999991, 0.09999991)
+shape = SubResource("RectangleShape2D_1mw37")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

@@ -6,7 +6,7 @@ class_name Player
 @export var player_speed: float = 6
 @export var player: Area2D 
 
-
+##variables de déplacement du personnage
 var screen_size: Vector2
 	#test raté
 	#set(size):
@@ -19,13 +19,16 @@ var player_position: Vector2
 		#player_position = player_position.clamp(Vector2.ZERO, screen_size)
 
 
+
+
 func _ready() -> void:
 	screen_size = get_viewport().get_visible_rect().size
 	screen_size -= Vector2(45, 40)
 	screen_left += Vector2(45, 45)
 	print("screen size : ", screen_size)
-	#pass
 	
+	
+
 
 
 
