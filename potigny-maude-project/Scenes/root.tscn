@@ -39,43 +39,80 @@ debug_color = Color(0.93007904, 2.8493405e-05, 0.660198, 0.41960785)
 
 [node name="Pickup" parent="coins" unique_id=480741249 instance=ExtResource("4_c3mwy")]
 position = Vector2(575, 140)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup2" parent="coins" unique_id=116658919 instance=ExtResource("4_c3mwy")]
 position = Vector2(700, 90)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup3" parent="coins" unique_id=1194930116 instance=ExtResource("4_c3mwy")]
 position = Vector2(800, 150)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup4" parent="coins" unique_id=425157816 instance=ExtResource("4_c3mwy")]
 position = Vector2(850, 240)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup5" parent="coins" unique_id=1841624557 instance=ExtResource("4_c3mwy")]
 position = Vector2(780, 330)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup6" parent="coins" unique_id=967366083 instance=ExtResource("4_c3mwy")]
 position = Vector2(680, 410)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup7" parent="coins" unique_id=1397113113 instance=ExtResource("4_c3mwy")]
 position = Vector2(575, 470)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup8" parent="coins" unique_id=789393760 instance=ExtResource("4_c3mwy")]
 position = Vector2(470, 410)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup9" parent="coins" unique_id=768704669 instance=ExtResource("4_c3mwy")]
 position = Vector2(370, 330)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup10" parent="coins" unique_id=1479597847 instance=ExtResource("4_c3mwy")]
 position = Vector2(300, 240)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup11" parent="coins" unique_id=517848385 instance=ExtResource("4_c3mwy")]
 position = Vector2(350, 150)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Pickup12" parent="coins" unique_id=1086392695 instance=ExtResource("4_c3mwy")]
 position = Vector2(450, 90)
+base_value = 1
+speed = 100.0
+moving_on_x = true
 
 [node name="Keys" type="Node2D" parent="." unique_id=1763917883]
 
 [node name="Area2D" parent="Keys" unique_id=343127220 instance=ExtResource("5_4g5cr")]
+position = Vector2(66, 385)
 
 [connection signal="collected" from="coins/Pickup" to="." method="_on_pickupcoin_collected"]
 [connection signal="collected" from="coins/Pickup2" to="." method="_on_pickupcoin_collected"]

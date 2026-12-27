@@ -10,13 +10,12 @@ var coins:int = 0:
 		coins_updated.emit(coins)
 		print(coins)
 
-
+#trier les coins
 var inventory: Array[String]
 
 
 
 func _ready() -> void:
-	
 	
 	##Tentative d'utilisation des groupes (ne fonctionne pas)
 	#var coin: Array = get_tree().get_nodes_in_group("CollectibleCoins")
@@ -30,8 +29,8 @@ func _ready() -> void:
 	
 	sort_coins()
 	print(inventory)
-	coins_updated.connect(sort_coins)
-	print(inventory)
+	#coins_updated.connect(sort_coins)
+	#print(inventory)
 
 
 
@@ -49,10 +48,13 @@ func add_coins(coins_to_add: int):
 func update_hud():
 	hud.update_coins(coins)
 
-#fonctionne sur 1 instance -> puis dupliquer
+#fonctionne sur 1 instance de la scène -> il faut la dupliquer
 func _on_pickupcoin_collected(_base_value: int) -> void:
 	add_coins(1)
+	sort_coins()
+	print(inventory)
 
+##---------------------------------------------------------------
 
 ###Inventaire
 ##ajouter et supprimer de l'inventaire
@@ -63,15 +65,15 @@ func delete_from_inventory(item):
 	inventory.erase(str(item))
 
 func sort_coins():
-	if coins_updated:
+	
 	#if coins == 1 :
 		#inventory.append("1 coin")
 	#if coins > 1 :
 		#inventory.append(str(coins) + " coins")
-		if coins > 0 :
-			inventory.append("coins")
-		if coins <= 0 :
-			inventory.erase("coins")
+	if coins > 0 :
+		add_to_inventory(coins)
+	if coins <= 0 :
+		delete_from_inventory(coins)
 
 ##signal pour update l'inventaire ou au moins les clefs ?
 #

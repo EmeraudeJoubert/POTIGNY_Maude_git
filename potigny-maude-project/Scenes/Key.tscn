@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ba2j3vfygvnqc"]
 
 [ext_resource type="Script" uid="uid://bayarnlimb65d" path="res://Scripts/key.gd" id="1_og2wv"]
+[ext_resource type="Texture2D" uid="uid://cmi7hus0kkvy4" path="res://Assets/Key_Red_1.png" id="2_i3td7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
 size = Vector2(250.00018, 550.00024)
@@ -11,6 +12,7 @@ script = ExtResource("1_og2wv")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1354419480]
 unique_name_in_owner = true
 scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_i3td7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1250823596]
 position = Vector2(0.5000002, 2.499995)

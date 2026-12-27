@@ -13,10 +13,3 @@ func _ready() -> void:
 func update_coins(new_coins: int):
 	coin_label.text = "Coins : %d" %new_coins
 	#revient à écrire ("Coins : " + String(new_coins)
-
-
-
-
-
-func _process(delta: float) -> void:
-	pass

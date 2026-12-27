@@ -22,10 +22,11 @@ func _physics_process(delta: float) -> void:
 	#moving(delta)
 	#oui(delta)
 	#test_moving(delta, -1)
+	
 	pass
 
 
-func _on_area_entered(area: Area2D) -> void:
+func _on_area_entered(_area: Area2D) -> void:
 	print("coin area entered")
 	
 	collected.emit(base_value)
@@ -69,3 +70,8 @@ func oui(delta: float):
 	if current_position == (initial_position_x + 100):
 		test_moving(delta, -1)
 		print("backwards")
+
+
+func _on_child_entered_tree(node: Node) -> void:
+	#test_moving(delta, 1)
+	print("coin spawned")

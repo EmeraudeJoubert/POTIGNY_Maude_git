@@ -8,7 +8,7 @@ var red_key
 var green_key
 var blue_key
 
-signal key_collected(type)
+signal key_collected()
 
 
 func _ready() -> void:
@@ -20,6 +20,7 @@ func _process(_delta: float) -> void:
 
 
 
+#signal et disparition
 func _on_area_entered(_area: Area2D) -> void:
 	print("key area entered")
 	key_collected.emit()

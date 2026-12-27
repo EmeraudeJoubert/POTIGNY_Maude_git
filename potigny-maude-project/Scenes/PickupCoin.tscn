@@ -6,8 +6,11 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
 size = Vector2(53, 54)
 
-[node name="Pickup" type="Area2D" unique_id=480741249]
+[node name="Pickup" type="Area2D" unique_id=480741249 groups=["CollectibleCoins"]]
 script = ExtResource("1_7w6g7")
+base_value = null
+speed = null
+moving_on_x = null
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=818143444]
 modulate = Color(0.9529412, 0.85490197, 0.49803922, 1)
@@ -19,3 +22,4 @@ scale = Vector2(0.99999994, 0.99999994)
 shape = SubResource("RectangleShape2D_1mw37")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="child_entered_tree" from="." to="." method="_on_child_entered_tree"]

@@ -2,12 +2,6 @@ extends Button
 #class_name ButtonMenu
 
 
-func _ready() -> void:
-	pass
-
-func _process(_delta: float) -> void:
-	pass
-
 #pour quitter le jeu
 func _on_pressed() -> void:
 	get_tree().quit()
