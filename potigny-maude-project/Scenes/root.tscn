@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bm1ep5u0c2ito" path="res://Scenes/HUD.tscn" id="4_4g5cr"]
 [ext_resource type="PackedScene" uid="uid://b5o423fa52gmk" path="res://Scenes/PickupCoin.tscn" id="4_c3mwy"]
 [ext_resource type="PackedScene" uid="uid://ba2j3vfygvnqc" path="res://Scenes/Key.tscn" id="5_4g5cr"]
+[ext_resource type="Texture2D" uid="uid://cgrmu6fw0njj5" path="res://Assets/fond.png" id="6_ckhy6"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1mw37"]
 size = Vector2(1401, 65.99994)
@@ -13,13 +14,16 @@ size = Vector2(1401, 65.99994)
 size = Vector2(1217.5, 46.999977)
 
 [node name="Root" type="Node2D" unique_id=119822348]
+z_index = 1
 script = ExtResource("1_c3mwy")
 
 [node name="Player" parent="." unique_id=946320543 instance=ExtResource("1_i04dx")]
+z_index = 1
 position = Vector2(575, 300)
 
 [node name="NotWorking" type="StaticBody2D" parent="." unique_id=1536240040]
 visible = false
+z_index = 1
 position = Vector2(572, 666)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="NotWorking" unique_id=952710518]
@@ -36,6 +40,7 @@ debug_color = Color(0.93007904, 2.8493405e-05, 0.660198, 0.41960785)
 [node name="Menu" parent="." unique_id=2036733030 instance=ExtResource("4_4g5cr")]
 
 [node name="coins" type="Node2D" parent="." unique_id=620968257]
+z_index = 1
 
 [node name="Pickup" parent="coins" unique_id=480741249 instance=ExtResource("4_c3mwy")]
 position = Vector2(575, 140)
@@ -110,9 +115,14 @@ speed = 100.0
 moving_on_x = true
 
 [node name="Keys" type="Node2D" parent="." unique_id=1763917883]
+z_index = 1
 
 [node name="Area2D" parent="Keys" unique_id=343127220 instance=ExtResource("5_4g5cr")]
 position = Vector2(66, 385)
+
+[node name="Fond" type="Sprite2D" parent="." unique_id=1997305280]
+position = Vector2(618, 345)
+texture = ExtResource("6_ckhy6")
 
 [connection signal="collected" from="coins/Pickup" to="." method="_on_pickupcoin_collected"]
 [connection signal="collected" from="coins/Pickup2" to="." method="_on_pickupcoin_collected"]

@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://bugswrkn3j0es" path="res://Scenes/StartButton.tscn" id="1_1ehe0"]
 [ext_resource type="PackedScene" uid="uid://dcdu2wvkqp7cw" path="res://Scenes/root.tscn" id="2_ce3w2"]
 [ext_resource type="PackedScene" uid="uid://bn80xjhtlpra4" path="res://Scenes/QuitButton.tscn" id="3_n45e2"]
+[ext_resource type="Texture2D" uid="uid://de36t8maj8c4i" path="res://Assets/backgropund.png" id="4_n45e2"]
+[ext_resource type="Texture2D" uid="uid://cgrmu6fw0njj5" path="res://Assets/fond.png" id="5_opfnp"]
 
 [node name="MainMenu" type="Control" unique_id=473175620]
 layout_mode = 3
@@ -13,6 +15,7 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=372780084]
+z_index = 2
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -38,6 +41,7 @@ target_scene = ExtResource("2_ce3w2")
 layout_mode = 2
 
 [node name="Label" type="Label" parent="." unique_id=2086554849]
+z_index = 2
 custom_minimum_size = Vector2(400, 100)
 layout_mode = 1
 anchors_preset = 2
@@ -53,3 +57,15 @@ text = "Credits :
 Font : Melons by Abo Daniel Studio -
 Self-made visuals - "
 vertical_alignment = 2
+
+[node name="Backgropund" type="Sprite2D" parent="." unique_id=348767287]
+modulate = Color(1, 1, 1, 0.54901963)
+light_mask = 0
+z_index = 1
+position = Vector2(590.6667, 331)
+scale = Vector2(0.32, 0.32)
+texture = ExtResource("4_n45e2")
+
+[node name="Fond" type="Sprite2D" parent="." unique_id=305938541]
+position = Vector2(571, 372)
+texture = ExtResource("5_opfnp")
