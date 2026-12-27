@@ -23,7 +23,7 @@ func _ready() -> void:
 	screen_size = get_viewport().get_visible_rect().size
 	screen_size -= Vector2(45, 40)
 	screen_left += Vector2(45, 45)
-	print(screen_size)
+	print("screen size : ", screen_size)
 	#pass
 	
 

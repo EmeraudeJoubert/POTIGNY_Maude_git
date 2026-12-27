@@ -26,7 +26,7 @@ func _physics_process(delta: float) -> void:
 
 
 func _on_area_entered(area: Area2D) -> void:
-	print("area entered")
+	print("coin area entered")
 	
 	collected.emit(base_value)
 	
